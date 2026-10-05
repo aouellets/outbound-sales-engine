@@ -1,16 +1,17 @@
 # Outbound Sales Engine
 
-**For AEs and SDRs: run a B2B outbound deal from cold email to close with sharper execution.** — built in-house by [Skill&nbsp;Me](https://skillme.dev).
+**For AEs and SDRs: run a B2B outbound deal from cold email to close with sharper execution.** — built in-house by [Skill&nbsp;Me](https://skillme.dev/?utm_source=github&utm_medium=readme&utm_campaign=pack-outbound-sales-engine).
 
 Reach for this when you own outbound deals and want every stage to land - not generic sales theory. It walks the full motion: write cold outreach that gets replies, prep discovery with a MEDDICC-gated prep sheet and the 60/40 talk-time rule, demo to the buyer's actual pain with a scripted beat structure, defuse the price/timing/competitor/status-quo objections with reframe patterns per category, answer RFPs and security questionnaires with a go/no-go score and compliance matrix, write a proposal that drives a next step, and run a mutual action plan plus a day-by-day follow-up cadence that gets the deal signed instead of going quiet. Built for AEs and SDRs who want sharper execution under deal pressure.
 
-⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
-
 ## Install
 
-- **From the catalog:** [skillme.dev/pack/outbound-sales-engine](https://skillme.dev/pack/outbound-sales-engine) — install the whole pack into Claude in one step.
+- **Claude, ChatGPT, Codex, Cursor (connector):** [install the whole pack from skillme.dev](https://skillme.dev/pack/outbound-sales-engine?utm_source=github&utm_medium=readme&utm_campaign=pack-outbound-sales-engine) — one connection, then ask for any skill by name.
+- **As files for Codex, Cursor, or Claude Code:** `npx @skillme/cli add discovery-call-prep objection-handler sales-proposal-writer rfp-response-writer mutual-action-plan demo-script sales-followup-cadence cold-email-craft --target all`
 - **With the skills CLI:** `npx skills add SkillMedev/outbound-sales-engine`
-- **Manually:** copy any `skills/<slug>/SKILL.md` into your Claude skills directory.
+- **Manually:** copy any `skills/<slug>/SKILL.md` into `.agents/skills/`, `.cursor/skills/`, or `.claude/skills/`.
+
+⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
 
 ## Skills in this pack
 
@@ -26,4 +27,4 @@ Reach for this when you own outbound deals and want every stage to land - not ge
 ## License
 
 MIT — see [LICENSE](LICENSE). Skills are portable `SKILL.md` files; the canonical
-copies live in the [Skill&nbsp;Me catalog](https://skillme.dev).
+copies live in the [Skill&nbsp;Me catalog](https://skillme.dev/browse?utm_source=github&utm_medium=readme&utm_campaign=pack-outbound-sales-engine).
